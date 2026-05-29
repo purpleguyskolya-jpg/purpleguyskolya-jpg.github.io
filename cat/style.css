@@ -1,0 +1,242 @@
+img{
+    width: 100%;
+    user-select: none;
+}
+.header{
+    background-image: url(pexels-anh-nguyen-517648218-36013157.jpg);
+    height: 400px;
+    background-size: cover;
+    background-position: 60% 70%;
+    color: rgb(201, 201, 201);
+    text-shadow: 0px 0px 6px rgb(61, 61, 61);
+    font-family: "Akt", sans-serif;
+}
+h1{
+    margin: 150px;
+    font-size: 40px;
+    user-select: none;
+    color: rgb(45, 45, 45);
+    text-shadow: 0px 0px 6px rgb(255, 255, 255);
+    padding-top: 150px
+    font-family: "Akt", sans-serif;
+    font-family: "Akt", sans-serif;
+    font-family: 'Comfortaa', cursive;
+    }
+
+
+.row{
+ 
+}
+h2{
+    text-align: center;
+    color: rgb(68, 68, 68);
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-family: 'Comfortaa', cursive;
+    text-shadow: 0px 0px 6px rgb(255, 255, 255);
+
+
+
+}
+.mein-kun{
+    color: rgb(44, 44, 44);
+    text-shadow: 0px 0px 6px #6d6d6d;
+    font-family: 'Comfortaa', cursive;
+    text-shadow: 0px 0px 6px rgb(179, 179, 179);
+}
+body{
+    background-image: linear-gradient(to right top, #c6c6c6, #a5a4a5, #858484, #666565, #484847);
+    min-height: 100vh;
+    font-family: 'Comfortaa', cursive;
+}
+.navbar{
+    background-color:  #6d6d6d;
+    font-family: 'Comfortaa', cursive;
+    text-shadow: 0px 0px 6px rgb(198, 198, 198);
+}
+.Perska{
+    color: rgb(44, 44, 44);
+    text-shadow: 0px 0px 6px #6d6d6d;
+    font-family: 'Comfortaa', cursive;
+    text-shadow: 0px 0px 6px rgb(172, 172, 172);
+}
+.Siamska{
+    color: rgb(44, 44, 44);
+    text-shadow: 0px 0px 6px #6d6d6d;
+    text-shadow: 0px 0px 6px rgb(173, 173, 173);
+    font-family: 'Comfortaa', cursive;
+}
+.bengal{
+    color: rgb(44, 44, 44);
+    text-shadow: 0px 0px 6px #6d6d6d;
+    text-shadow: 0px 0px 6px rgb(160, 160, 160);
+    font-family: 'Comfortaa', cursive;
+ }
+ .footer{
+    padding-bottom: 50px;
+    padding-top: 50px;
+    color: antiquewhite;
+    background-color: #6d6d6d;
+margin-top: 30px;
+font-family: "Akt", sans-serif;
+
+
+    }
+
+    i{
+    font-size: 1.5em;
+    margin: 10px;
+    font-family: "Akt", sans-serif;
+}
+.telegram-ico:hover{
+    color: #9ee0ff;
+    
+}
+.footer a{
+    font-size: 2em;
+    color: aliceblue;
+}
+.facebook-ico:hover{
+    color: rgb(59, 59, 202);
+}
+.instagram-ico:hover{
+    color: rgb(238, 178, 65);
+}
+.twitter-ico:hover{
+    color: rgb(48, 214, 255);
+}
+.grey{
+color: rgb(0, 0, 0);
+}
+.Ragdoll{
+ color: rgb(44, 44, 44);
+    text-shadow: 0px 0px 6px #6d6d6d;
+    font-family: "Akt", sans-serif;
+    font-family: "Akt", sans-serif;
+    font-family: 'Comfortaa', cursive;
+    text-shadow: 0px 0px 6px rgb(166, 166, 166);
+}
+button{
+background-color: gray;
+}
+body{
+  cursor: url('https://cdn.cursors-4u.net/previews/pretty-black-cat-2a2f357e-32.webp') 32 32, auto !important;
+  font-family: 'Nunito', sans-serif;
+  font-family: "Akt", sans-serif;
+    font-family: 'Comfortaa', cursive;
+    background: radial-gradient(circle, #7b7b7b 0%, #808080 100%);
+}
+.dark {
+    background: #111;
+    color: white;}
+
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5; /* Світло-сірий фон сторінки */
+    color: #333333; /* Темно-сірий текст */
+    /* padding: 30px 20px; */
+}
+
+
+/* ==========================================================================
+   Контейнер таблиці (Адаптивність під мобільні екрани)
+   ========================================================================== */
+.table-container {
+    width: 100%;
+    max-width: 1200px;
+    overflow-x: auto; /* Горизонтальна прокрутка на смартфонах */
+    background-color: #9b9b9b; /* Біла основа таблиці */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Легка сіра тінь */
+    border: 1px solid #e0e0e0;
+}
+
+/* ==========================================================================
+   Стилі самої таблиці
+   ========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+/* Загальні стилі для комірок і шапки */
+th, td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0; /* Сірі розділювачі рядків */
+}
+
+/* Стилі для заголовків (Шапка таблиці) */
+th {
+    background-color: #424242; /* Графітовий сірий колір */
+    color: #ffffff; /* Білий текст у шапці */
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.8px;
+}
+
+/* Скруглення кутів для першого та останнього заголовка */
+th:first-child {
+    border-top-left-radius: 8px;
+}
+
+th:last-child {
+    border-top-right-radius: 8px;
+}
+
+/* Ефект наведення курсору на рядок */
+tr:hover {
+    background-color: #f0f0f0; /* Світло-сіре підсвічування рядка */
+    transition: background-color 0.15s ease;
+}
+
+/* Виділення назв порід котів у першій колонці */
+td strong {
+    color: #212121; /* Акцентний темний колір для назви породи */
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   Сірі плашки (Badges) для рівнів активності
+   ========================================================================== */
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 4px; /* Прямокутніші плашки під стиль */
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Низький рівень активності */
+.badge.low {
+    background-color: #eeeeee;
+    color: #757575;
+}
+
+/* Середній рівень активності */
+.badge.medium {
+    background-color: #e0e0e0;
+    color: #616161;
+}
+
+/* Високий рівень активності */
+.badge.high {
+    background-color: #bdbdbd;
+    color: #424242;
+}
+
+/* Екстремальний рівень активності */
+.badge.extreme {
+    background-color: #757575;
+    color: #ffffff;
+}
+p{
+    text-shadow: 0px 0px 6px rgb(148, 148, 148);
+}
+.foot{
+    text-shadow: 0px 0px 6px rgb(107, 107, 107);
+}
